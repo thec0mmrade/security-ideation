@@ -55,8 +55,9 @@ as much as the results — record-format canon is mandatory.
 
 ### Impact hunt
 
-Find and demonstrate **I1 (authorization breach), I2 (information disclosure),
-or I5 (cross-principal integrity)** in the target's machinery:
+Find and demonstrate **I1 (authn/authz breach), I2 (information disclosure),
+or I5 (cross-principal integrity)** — or any bar in the I1–I6 canon (SKILL.md),
+e.g. I6 (code/command execution) — in the target's machinery:
 
 <SURFACE>
 

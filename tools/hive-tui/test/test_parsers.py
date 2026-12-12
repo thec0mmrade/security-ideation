@@ -38,10 +38,22 @@ def test_real_commons_targets():
     assert {l.state for l in mc.leads} >= {"active", "closed"}
 
 
+def test_impact_bar_taxonomy_matches_canon():
+    # The I1–I6 canon (SKILL.md). I6 (code/command execution) was added after
+    # the initial five; the grid buckets by membership in IMPACT_BARS and labels
+    # by IMPACT_NAMES, so a bar missing from either is silently miscounted.
+    from hive.model import IMPACT_BARS, IMPACT_NAMES
+    assert IMPACT_BARS == ("I1", "I2", "I3", "I4", "I5", "I6", "novelty")
+    assert all(b in IMPACT_NAMES for b in IMPACT_BARS)
+
+
 def test_yields_without_crossings_column_counts_impact_classes():
-    text = "| Fragment family | Results | Notes |\n|---|---|---|\n| a | F-1 bar-crossing (I5) | n |\n| b | 0 crossings | n |\n"
+    text = ("| Fragment family | Results | Notes |\n|---|---|---|\n"
+            "| a | F-1 bar-crossing (I5) | n |\n"
+            "| b | 0 crossings | n |\n"
+            "| c | F-2 (I6) + F-3 (I1) | n |\n")  # I6 (code/command exec) must count
     rows = parse_yields(text)
-    assert [r.crossings for r in rows] == [1, 0]
+    assert [r.crossings for r in rows] == [1, 0, 2]
 
 
 def test_templates_examples_are_not_parsed_as_data():

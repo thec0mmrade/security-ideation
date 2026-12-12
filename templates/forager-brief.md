@@ -39,7 +39,7 @@ Deposit file at the **ABSOLUTE path** inside the skill repository: `<repo>/commo
 - Full canon (status vocabulary, yields scores, event field names): `references/stigmergy.md` → *Formats the hive reads*.
 
 ## Rules
-- Impact bars I1–I5; scenario table before probing; deterministic validation; early-exit ×2 on bar crossings
+- Impact bars I1–I6; scenario table before probing; deterministic validation; early-exit ×2 on bar crossings
 - Config hygiene: changes logged + reverted+verified; one container per forager means your config changes affect only your own rig
 - Honesty: below-bar closes with kill reasons are valid results; do not inflate
 - Explorer foragers (assigned to unmarked territory): your job is coverage of the space BETWEEN marks — log what you tested even when clean, as scoped negative facts

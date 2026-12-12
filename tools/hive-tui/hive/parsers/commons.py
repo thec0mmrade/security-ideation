@@ -97,8 +97,8 @@ def parse_yields(text: str) -> list[YieldRow]:
                     m = re.search(r"\d+", row[cross_i])
                     crossings = int(m.group()) if m else 0
                 elif not re.match(r"\s*\**0\b", res):
-                    # No crossings column: count impact-class mentions (I1..I5) in the results cell.
-                    crossings = len(re.findall(r"\bI[1-5]\b", res))
+                    # No crossings column: count impact-class mentions (I1..I6) in the results cell.
+                    crossings = len(re.findall(r"\bI[1-6]\b", res))
                 rows_out.append(YieldRow(plain(row[0]), plain(res), crossings,
                                          plain(row[notes_i]) if notes_i < len(row) else ""))
         # Bullet form: "- <family>: HIGH (2 findings)"
@@ -107,7 +107,7 @@ def parse_yields(text: str) -> list[YieldRow]:
             if not m:
                 continue
             tail = (m.group(3) or "").strip(" ()")
-            crossings = len(re.findall(r"\bI[1-5]\b", b))
+            crossings = len(re.findall(r"\bI[1-6]\b", b))
             rows_out.append(YieldRow(plain(m.group(1)), (m.group(2) + (" — " + tail if tail else "")),
                                      crossings, title or ""))
     return rows_out

@@ -134,7 +134,7 @@ class StatsBar(Static):
 
 
 class ImpactGrid(Static):
-    """One tile per impact class (I1–I5 + novelty) with the finding count."""
+    """One tile per impact class (I1–I6 + novelty) with the finding count."""
 
     DEFAULT_CSS = "ImpactGrid { height: 7; }"
 
