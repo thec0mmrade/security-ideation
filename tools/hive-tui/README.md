@@ -72,7 +72,7 @@ The reducer is idempotent per ID, so the same fact can arrive from both markdown
 | `1` | **Hive**: phase chips (who's where), the animated honeycomb, the research-journal log, and run stats |
 | `2` | **Foragers**: leases, status, phase, budget burn, req/s with a pacing warning above 1 req/s, and an activity sparkline |
 | `3` | **Hypotheses**: a filterable ledger with a detail pane (fragment, observable, evidence, status history) |
-| `4` | **Findings**: the impact-class grid (I1–I5, novelty) and each finding's discovery chain |
+| `4` | **Findings**: the impact-class grid (I1–I6, novelty) and each finding's discovery chain |
 | `5` | **Commons**: a per-target tree of marks, aversion marks, landmarks (stale ones marked) and leases, plus a yield-gradient chart |
 
 `space` pauses replay, or holds incoming events when live. `+` and `-` change speed, `[` and `]` scrub 25 events, `home` and `end` jump to the start or end. `f` cycles the hypothesis status filter, `/` searches, `r` reloads the commons, `ctrl+p` opens the command palette, and `q` quits. Mouse works everywhere.

@@ -21,7 +21,7 @@ The repo is consumed by copying/symlinking the folder into an agent's skill dire
 
 When invoked to actually *do* research (not edit the skill), follow the blueprint in `SKILL.md` — this is the short version:
 
-1. **State the objective and its type.** One concrete goal ("find novel desync triggers"), and pick **novelty hunt** (bar = new knowledge) or **impact hunt** (bar = a crossed impact class I1–I5). The type sets what counts as a result. Get user confirmation.
+1. **State the objective and its type.** One concrete goal ("find novel desync triggers"), and pick **novelty hunt** (bar = new knowledge) or **impact hunt** (bar = a crossed impact class I1–I6). The type sets what counts as a result. Get user confirmation.
 2. **Design the evaluation primitive first** — an automatable, expectation-free observable that proves a hypothesis true. If you can't design one, say so; the topic may be unsuitable.
 3. **Consume the commons before ideating.** Read `commons/<target>/avoid.md` (inherited rule-outs — don't re-derive closed paths), `yields.md` (weight corpus sampling toward productive seams), and `known-behaviors.md` (pre-warmed target model).
 4. **Stand up working files** from `templates/` (journal, hypothesis, evidence-log) at the start, not mid-run.

@@ -60,7 +60,7 @@ Install, then start a research project with a concrete objective:
 
 The skill drives the loop in blueprint order:
 
-1. **Objective + type** — confirms the goal and that this is an *impact hunt* (bar = a crossed impact class I1–I5), not a novelty hunt. This sets what counts as a result.
+1. **Objective + type** — confirms the goal and that this is an *impact hunt* (bar = a crossed impact class I1–I6), not a novelty hunt. This sets what counts as a result.
 2. **Evaluation primitive first** — designs an automatable, expectation-free observable *before* ideating (e.g. "does a value stored by principal A ever appear in a stream served to principal B?").
 3. **Consume the commons** — reads `commons/memcached/avoid.md` (inherited rule-outs — closed paths are not re-derived), `yields.md` (samples the corpus toward productive seams), and `known-behaviors.md` (pre-warmed target model).
 4. **Stand up working files** from `templates/` (journal, hypotheses, evidence log).

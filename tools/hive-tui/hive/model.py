@@ -9,13 +9,14 @@ from .events import EPOCH
 
 # Hypothesis status vocabulary from templates/hypothesis.md.
 HYP_STATUSES = ("proposed", "flagged", "classified", "proven", "failed", "anomaly", "parked")
-IMPACT_BARS = ("I1", "I2", "I3", "I4", "I5", "novelty")
+IMPACT_BARS = ("I1", "I2", "I3", "I4", "I5", "I6", "novelty")
 IMPACT_NAMES = {
-    "I1": "authorization breach",
+    "I1": "authn/authz breach",
     "I2": "disclosure",
     "I3": "memory corruption",
-    "I4": "persistent exhaustion",
+    "I4": "availability degradation",
     "I5": "cross-client integrity",
+    "I6": "code/command exec",
     "novelty": "new knowledge",
 }
 CLAIM_STATUSES = ("claimed", "in-progress", "resolved", "refuted", "parked", "contested")

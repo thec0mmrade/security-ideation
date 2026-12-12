@@ -18,7 +18,7 @@ One JSON object per line, append-only, in the run directory. Single session: `ev
 | `run.start` | `objective`, `hunt` (`novelty`\|`impact`), `target`, `budget` | the journal header is written |
 | `phase` | `name` (`ideation`\|`evaluation`\|`weaponization`\|`cascade`) | a phase transition is journaled |
 | `claim` | `id` (forager), `lead`, `status`, `budget` | a lease in `claims.md` changes state |
-| `hyp.new` | `id`, `family`, `bar` (I1–I5\|`novelty`), optional `text` | a hypothesis record is created |
+| `hyp.new` | `id`, `family`, `bar` (I1–I6\|`novelty`), optional `text` | a hypothesis record is created |
 | `hyp.status` | `id`, `status` (the hypothesis template vocabulary) | a hypothesis changes status |
 | `probe` | `eid`, `hyp`, `verdict` (`baseline`\|`flag`\|`clean`\|`error`) | an evidence-log entry is appended |
 | `anomaly` | `id`, `fingerprint` | an anomaly is registered |
