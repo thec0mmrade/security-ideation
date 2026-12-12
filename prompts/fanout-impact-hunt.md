@@ -53,8 +53,9 @@ canon is mandatory.
 
 ## Objective
 
-Impact hunt, multi-session fan-out. Find and demonstrate **I1 (authorization
-breach), I2 (information disclosure), or I5 (cross-principal integrity)** in
+Impact hunt, multi-session fan-out. Find and demonstrate **I1 (authn/authz
+breach), I2 (information disclosure), or I5 (cross-principal integrity)** — or
+any bar in the I1–I6 canon (SKILL.md), e.g. I6 (code/command execution) — in
 <TARGET>'s multi-principal machinery:
 
 <MACHINERY>

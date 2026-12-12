@@ -6,7 +6,7 @@ A finding = a proven hypothesis with proven security impact on a specific target
 ## F-0004  [status: impact-proven | reported | triaged | published | duplicate]
 
 **Target**: redacted-bank.com (program: <program/VDP name + scope ref>)
-**Impact bar**: which class was crossed — e.g. I1 authorization breach · I2 disclosure · I3 memory corruption · I4 persistent exhaustion · I5 cross-client integrity — or "below-bar close (kill reason)"
+**Impact bar**: which class was crossed — e.g. I1 authn/authz breach · I2 disclosure · I3 memory corruption · I4 persistent availability (exhaustion or poisoned shared state) · I5 cross-client integrity · I6 code/command execution — or "below-bar close (kill reason)"
 **Attack class**: HTTP desync → Response Queue Poisoning (CL.0-like trigger)
 **Novelty**: novel trigger / novel pattern / novel class / known-class-new-vector
 

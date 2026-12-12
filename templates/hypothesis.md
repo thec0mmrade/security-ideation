@@ -7,7 +7,7 @@ One file per hypothesis (or a table row in a batch ledger). ID format: `H-<batch
 
 "Parked" = below-the-bar or precondition-blocked on impact hunts — always recorded with its kill reason; parked candidates are valid output and feed the cascade.
 
-- **Impact bar** (impact hunts): which class this targets — e.g. I1 authorization breach · I2 disclosure · I3 memory corruption · I4 persistent exhaustion · I5 cross-client integrity — or "novelty" for a novelty hunt
+- **Impact bar** (impact hunts): which class this targets — e.g. I1 authn/authz breach · I2 disclosure · I3 memory corruption · I4 persistent availability (exhaustion or poisoned shared state) · I5 cross-client integrity · I6 code/command execution — or "novelty" for a novelty hunt
 - **Scenario table** (impact hunts, completed BEFORE probing):
   - **Who**: unauthenticated client / authenticated low-priv / app-mediated / injected bytes into shared stream
   - **From where**: direct connection / app-mediated input / replayed traffic

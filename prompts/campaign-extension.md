@@ -25,6 +25,16 @@ are contract (see `prompts/README.md`).
 - `<MODE_WINDOWS>` (optional): if the round requires reconfiguration windows
   (e.g. LDAP on/off), state the schedule and who runs it (orchestrator flips
   between windows; foragers never reconfigure shared state).
+- `<CREDENTIALS>` (impact hunts escalating to an authenticated/privileged
+  round): the accounts or privilege this round needs and who supplies them —
+  e.g. "2 different-tenant low-priv accounts (owner-provided)", an API token, a
+  self-registration approval. This is the gating input when the prior round
+  parked its best leads *pending credentials* (its `open-leads.md` reads "needs
+  auth" / "needs N accounts" — the common outcome of an unauth round against an
+  auth-gated target). Name it explicitly; a lead still missing its required
+  credential stays parked, not probed. Foragers NEVER self-provision, guess, or
+  brute-force credentials to unblock a lead (hard rules 1 and 2) — if the
+  credential is not supplied here, the round does not attempt that lead.
 
 ## Prompt (copy everything below into the fresh session)
 
@@ -65,6 +75,12 @@ mandatory.
 ## This round
 
 <ROUND_THEME — expanded: what is new, what makes it worth a round>
+
+- If this round is the **authenticated/privileged escalation** of a prior
+  unauth round: the credentials named in `<CREDENTIALS>` are now supplied, and
+  the leads the prior round parked "pending creds" are this round's primary
+  lane seeds. Any such lead whose required credential is still absent stays
+  parked — it is not a defect to carry it forward unprobed.
 
 ## Heartbeats (watchability is a hard requirement)
 

@@ -68,10 +68,10 @@ That single inequality is the whole argument for designing the primitive first: 
 
 ## Weaponization: thresholding against the bar
 
-A proven hypothesis is scored by the best impact any scenario achieves, and counts as a finding only when that impact crosses a bar B drawn from the enumerated impact classes (I1 authorization breach, I2 information disclosure, I3 memory corruption or crash, I4 persistent resource exhaustion, I5 cross-principal integrity):
+A proven hypothesis is scored by the best impact any scenario achieves, and counts as a finding only when that impact crosses a bar B drawn from the enumerated impact classes (I1 authentication-or-authorization breach, I2 information disclosure, I3 memory corruption or crash, I4 persistent availability degradation — resource exhaustion or poisoned shared state, I5 cross-principal integrity, I6 code/command execution; these are *impacts, not mechanisms* — a technique like SSRF is a route to one of them, not a class — see SKILL.md for the canonical list):
 
 ```latex
-X(h) = \max_{\sigma \in \text{scenarios}} \operatorname{sev}(\sigma), \qquad \text{finding} \iff X(h) \ge B,\ \ \text{class} \in \{I_1,\dots,I_5\}
+X(h) = \max_{\sigma \in \text{scenarios}} \operatorname{sev}(\sigma), \qquad \text{finding} \iff X(h) \ge B,\ \ \text{class} \in \{I_1,\dots,I_6\}
 ```
 
 The scenario table computes this maximum before any probing. A candidate whose best achievable severity already falls short of the bar is parked with zero probe budget spent:

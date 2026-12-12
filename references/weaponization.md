@@ -6,7 +6,7 @@ A proven hypothesis is a research lead. It becomes a **finding** when it demonst
 
 When the objective is *exploitable* findings rather than novel behaviors (see SKILL.md, objective types), weaponization starts **before** evaluation:
 
-- **Enumerate the impact bar** as checkable classes (authorization breach, information disclosure, memory corruption, persistent resource exhaustion, cross-client/cross-principal integrity) and rule out below-the-bar behaviors explicitly at project start.
+- **Enumerate the impact bar** as checkable classes (authentication-or-authorization breach, information disclosure, memory corruption/crash, persistent availability degradation — resource exhaustion or poisoned shared state, cross-client/cross-principal integrity, code/command execution — the I1–I6 canon in SKILL.md) and rule out below-the-bar behaviors explicitly at project start. Classify by the *harm reached*, not the technique: SSRF, CSRF, injection, and crypto failures are routes to one of these classes, never bars in themselves.
 - **Scenario table per hypothesis, before any probing**:
 
   | field | question |
